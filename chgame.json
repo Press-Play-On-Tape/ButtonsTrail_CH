@@ -1,0 +1,15 @@
+{
+  "id": "buttonstrail",
+  "title": "BUTTONS TRAIL",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Guide Zakarel along the Dark Trails. Move between the tiles to turn on all the switches and collect every gem, but be careful: most tiles collapse once crossed, so you cannot back-track.\n\nNormal tiles fall away once crossed, double tiles can be crossed twice, solid tiles never fall and linked tiles all fall together. Later trails bring shadows: red ones move in step with you, green ones come after you to block your path.\n\nSixty-one trails, each rated out of three stars by how few moves you take.",
+  "genre": "Puzzle",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-pad", "action": "Move"},
+    {"control": "A", "action": "Select / next trail"},
+    {"control": "B", "action": "Back (hold in a trail to give up)"},
+    {"control": "START", "action": "Skip the splash (hold to quit)"}
+  ]
+}
